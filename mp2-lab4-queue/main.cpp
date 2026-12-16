@@ -11,7 +11,7 @@ int main() {
     srand(time(0));
 
     const int NODE_COUNT = 9;
-    const int TICKS = 15;
+    const int TACTS = 20;
     const double pNewTask = 0.8;//вероятность
     const int MIN_TIME = 2;
     const int MAX_TIME = 6;
@@ -21,7 +21,7 @@ int main() {
     int nextId = 1;
 
 
-    for (int tick = 1; tick <= TICKS; tick++) {
+    for (int tick = 1; tick <= TACTS; tick++) {
         cout << "Такт " << tick << "\n";
 
         if ((rand() / (double)RAND_MAX) < pNewTask) {
