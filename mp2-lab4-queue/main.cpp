@@ -13,7 +13,7 @@ int main() {
     const int NODE_COUNT = 9;
     const int TACTS = 20;
     const double pNewTask = 0.8;//вероятность
-    const int MIN_TIME = 2;
+    const int MIN_TIME = 1;
     const int MAX_TIME = 6;
 
     Cluster cluster(NODE_COUNT);
